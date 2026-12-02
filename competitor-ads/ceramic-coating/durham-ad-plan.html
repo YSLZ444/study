@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Definitive Detailing: Durham Meta Ad Plan</title>
+<style>
+  @page { size: Letter; margin: 0.6in 0.65in 0.7in; }
+  :root { --ink:#1c2128; --muted:#5b6470; --line:#dde2e8; --accent:#0b6bcb; --accent-soft:#e8f1fb; --gold:#b7791f; --gold-soft:#fdf5e6; --green:#1f7a4d; --green-soft:#e9f6ef; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 26pt; margin: 0 0 4px; letter-spacing: -0.5px; }
+  h2 { font-size: 15pt; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); color: var(--ink); }
+  h3 { font-size: 11.5pt; margin: 14px 0 6px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0 0 8px; padding-left: 18px; } li { margin-bottom: 3px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 9pt; }
+  section { margin-bottom: 22px; }
+  .page-break { break-before: page; }
+  .avoid { break-inside: avoid; }
+
+  .cover { background: var(--ink); color: #fff; border-radius: 10px; padding: 26px 28px; margin-bottom: 20px; }
+  .cover .kicker { text-transform: uppercase; letter-spacing: 2px; font-size: 8.5pt; color: #9fc4ee; margin-bottom: 8px; }
+  .cover p { color: #cfd6de; margin: 6px 0 0; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 18px; }
+  .fact { background: rgba(255,255,255,0.08); border-radius: 8px; padding: 10px 12px; }
+  .fact b { display: block; font-size: 14pt; color: #fff; } .fact span { font-size: 8.5pt; color: #b7c1cc; }
+
+  .callout { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; margin: 10px 0; }
+  .callout.gold { background: var(--gold-soft); border-color: var(--gold); }
+  .callout.green { background: var(--green-soft); border-color: var(--green); }
+
+  .pkgs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 10px 0 6px; }
+  .pkg { border: 1.5px solid var(--line); border-radius: 10px; padding: 14px 16px; position: relative; }
+  .pkg.best { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .pkg .tag { position: absolute; top: -10px; right: 14px; background: var(--accent); color: #fff; font-size: 8pt; font-weight: 700; padding: 3px 9px; border-radius: 20px; letter-spacing: .5px; }
+  .pkg .name { font-weight: 700; font-size: 12pt; }
+  .pkg .price { font-size: 24pt; font-weight: 800; margin: 2px 0; }
+  .pkg .per { color: var(--muted); font-size: 9pt; }
+
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.5pt; }
+  th { text-align: left; background: #f3f5f8; font-weight: 700; padding: 7px 8px; border-bottom: 1.5px solid var(--line); }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+
+  .steps { counter-reset: s; list-style: none; padding: 0; }
+  .steps li { counter-increment: s; position: relative; padding-left: 30px; margin-bottom: 8px; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 9pt; font-weight: 700; text-align: center; line-height: 20px; }
+
+  .ad { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; break-inside: avoid; }
+  .ad-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+  .ad-head b { font-size: 11.5pt; }
+  .pill { display: inline-block; font-size: 8pt; padding: 2px 8px; border-radius: 20px; background: #f0f2f5; color: var(--muted); margin-left: 4px; }
+  .pill.blue { background: var(--accent-soft); color: var(--accent); }
+  .script { background: #f8f9fb; border-radius: 6px; padding: 8px 10px; margin: 6px 0; font-size: 9.5pt; }
+  .script div { margin-bottom: 3px; } .script em { color: var(--muted); font-style: normal; font-weight: 700; display: inline-block; min-width: 52px; }
+  .copy { border-left: 3px solid var(--line); padding-left: 10px; margin: 6px 0; font-size: 9.5pt; }
+  .meta { font-size: 9pt; color: var(--muted); }
+  .meta b { color: var(--ink); }
+  .why { font-size: 9pt; color: var(--green); margin-top: 4px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .check li { list-style: none; margin-left: -18px; } .check li::before { content: "☐  "; color: var(--accent); }
+  .footer-note { font-size: 8.5pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; margin-top: 16px; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="kicker">Meta Ad Plan · Version 2 · December 2026</div>
+  <h1>Definitive Detailing</h1>
+  <p style="font-size:13pt;color:#fff;margin-top:2px">Ceramic Coating Ads for Durham Region</p>
+  <p>Built from research on 62 active Canadian ceramic coating ads (22 shops) in the Meta Ad Library.</p>
+  <div class="facts">
+    <div class="fact"><b>$749</b><span>5-Year Coating</span></div>
+    <div class="fact"><b>$1,099</b><span>8-Year Coating</span></div>
+    <div class="fact"><b>Free</b><span>Windows + wheels coating with 8-Year</span></div>
+    <div class="fact"><b>Lead form</b><span>+ landing page form</span></div>
+  </div>
+</div>
+
+<section>
+  <h2>At a glance</h2>
+  <ol class="steps">
+    <li><b>Offer:</b> two packages. Push the <b>8-Year at $1,099</b> with <b>free windows + wheels coating</b>. It's also cheaper per year ($137 vs $150).</li>
+    <li><b>December hook:</b> "Salt Season." Durham drivers live on the 401, 412 and 407. No competitor we found leads with a winter story.</li>
+    <li><b>Funnel:</b> Meta instant form (higher-intent) first, landing page second. Text every lead back within 5 minutes.</li>
+    <li><b>Campaign:</b> one Leads campaign, Durham Region, broad targeting, $30–50/day, 7 distinct ads to start.</li>
+    <li><b>Measure bookings, not just leads.</b> Track lead → ad → booked → revenue in a simple sheet.</li>
+  </ol>
+</section>
+
+<section class="avoid">
+  <h2>1 · The offer</h2>
+  <div class="pkgs">
+    <div class="pkg">
+      <div class="name">5-Year Ceramic Coating</div>
+      <div class="price">$749</div>
+      <div class="per">≈ $150 per year of protection</div>
+      <p class="small" style="margin-top:8px">Entry option. Lead with this price in ads ("from $749") so price shoppers raise their hand.</p>
+    </div>
+    <div class="pkg best">
+      <span class="tag">RECOMMENDED</span>
+      <div class="name">8-Year Ceramic Coating</div>
+      <div class="price">$1,099</div>
+      <div class="per">≈ $137 per year · <b>+ FREE windows &amp; wheels coating</b></div>
+      <p class="small" style="margin-top:8px">The one we want them to pick: longer protection, lower cost per year, plus the free extra.</p>
+    </div>
+  </div>
+  <div class="callout">
+    <b>Rule: never discount the 8-Year. Add value instead.</b> In the research, ads offering a <i>free extra</i> (windows, wheels, interior) were the most-copied and longest-running pattern. Plain % discounts showed up in only 2 of 62 ads.
+  </div>
+  <div class="callout gold">
+    <b>Scarcity (your decision):</b> "first/next 10" limits appear at 7 of 22 competitors. If you can stick to it, cap the December free windows + wheels offer at <b>10 cars</b> and update the count in your ads. Only say it if it's true.
+  </div>
+</section>
+
+<section class="avoid">
+  <h2>2 · What's working for competitors</h2>
+  <table>
+    <tr><th style="width:34%">Pattern</th><th>Evidence</th><th style="width:30%">How we use it</th></tr>
+    <tr><td><b>Free add-on + limited spots</b></td><td>Same agency template at 4 shops (GTA, Hamilton, Montreal, Vancouver), running 230–532 days</td><td>Free windows + wheels with the 8-Year, 10 cars in December</td></tr>
+    <tr><td><b>Simple price card, all-in</b></td><td>The LAB Mississauga's "$199 all in" ads have run 991–1,419 days</td><td>5-Year vs 8-Year price card ad</td></tr>
+    <tr><td><b>Video + checklist captions</b></td><td>Video outnumbers images 41 to 18</td><td>Beading + finished-car videos, short checklist captions</td></tr>
+    <tr><td><b>City in the first line</b></td><td>33 of 62 ads name the city or area up front</td><td>"Durham drivers…", one version per town</td></tr>
+    <tr><td><b>Problem first</b></td><td>Salt, rock chips, swirls, fading in 24 ads</td><td>401 salt and slush angle</td></tr>
+  </table>
+  <p class="small muted"><b>Gaps nobody is filling:</b> a Canadian-winter story, cost-per-year maths, the owner on camera, proof the coating still beads after time, and new-car buyers vs the dealer package.</p>
+</section>
+
+<section class="page-break">
+  <h2>3 · The funnel</h2>
+  <div class="two">
+    <div>
+      <h3>Option A: Meta instant form <span class="pill blue">start here</span></h3>
+      <p class="small">Cheaper, faster leads. Choose the <b>"Higher intent"</b> form type so people confirm their details before submitting.</p>
+      <table>
+        <tr><th>#</th><th>Question</th></tr>
+        <tr><td>1</td><td>Vehicle year, make, model</td></tr>
+        <tr><td>2</td><td>Which package? <span class="muted">5-Year $749 / 8-Year $1,099 / Help me choose</span></td></tr>
+        <tr><td>3</td><td>Paint condition? <span class="muted">New / Some swirls / Needs correction / Not sure</span></td></tr>
+        <tr><td>4</td><td>When? <span class="muted">This month / 1–2 months / Just pricing</span></td></tr>
+      </table>
+      <p class="small">Plus auto-filled name, phone, email, postal code.<br>
+      <b>Intro headline:</b> "Lock in your coating price"<br>
+      <b>Thank-you screen:</b> "We'll text you shortly" + Call button.</p>
+    </div>
+    <div>
+      <h3>Option B: Landing page form <span class="pill">add next</span></h3>
+      <ol class="small" style="padding-left:16px">
+        <li><b>Headline:</b> "Ceramic Coating in Durham Region: 5 &amp; 8-Year Protection"</li>
+        <li><b>Hero:</b> muted, autoplaying beading video</li>
+        <li><b>Package cards:</b> $749 / $1,099, with the 8-Year marked "Recommended + free windows &amp; wheels"</li>
+        <li><b>Gallery</b> of finished cars</li>
+        <li><b>Reviews</b> (Google rating, if you want to use it)</li>
+        <li><b>FAQ:</b> winter care, time in shop, washing after, warranty</li>
+        <li><b>Same 4-question form</b></li>
+      </ol>
+      <p class="small">Install the <b>Pixel + Conversions API</b> and fire a <code>Lead</code> event on submit.</p>
+    </div>
+  </div>
+
+  <div class="callout green avoid">
+    <b>Speed to lead: the biggest lever after the ad.</b> Text every lead <b>within 5 minutes</b>:<br>
+    <i>"Hi [name], it's [you] from Definitive Detailing. Got your request for the [package] on your [vehicle]. Quick question: is it parked outside or in a garage?"</i><br>
+    Ending on a question gets replies. Follow up on day 1, 3 and 7.
+  </div>
+</section>
+
+<section class="avoid">
+  <h2>4 · Campaign setup</h2>
+  <table>
+    <tr><th style="width:28%">Setting</th><th>Choice</th></tr>
+    <tr><td>Objective</td><td>Leads · Advantage+ campaign budget</td></tr>
+    <tr><td>Budget</td><td>$30–50/day to start (≈ $900–1,500/month)</td></tr>
+    <tr><td>Location</td><td>Durham Region + ~10–15 km: Pickering, Ajax, Whitby, Oshawa, Courtice, Bowmanville, Uxbridge, Port Perry</td></tr>
+    <tr><td>Audience</td><td>Age 25–65+, broad (no interests). The creative does the targeting.</td></tr>
+    <tr><td>Placements</td><td>Advantage+ (Facebook + Instagram, Feed + Reels + Stories)</td></tr>
+    <tr><td>Ads</td><td>Start with the 7 ads in Section 5. Add 3–4 new ones every 2–3 weeks.</td></tr>
+  </table>
+  <h3>When to cut or keep an ad</h3>
+  <ul>
+    <li>After <b>$100–150 spent</b> on an ad: pause it if it has 0 leads or costs more than 2× your target per lead.</li>
+    <li>Move budget to the ads whose leads actually <b>book</b>, not just the cheapest leads.</li>
+    <li>Refresh creative when frequency passes <b>~3.5</b>. Local audiences tire quickly.</li>
+    <li><b>Target cost per lead:</b> if you close 1 in 4 leads and want to spend at most ~$150 to win a $1,099 job, aim for <b>~$35–40 per lead</b>. Adjust once you know your real close rate.</li>
+  </ul>
+</section>
+
+<section class="page-break">
+  <h2>5 · The first 7 ads</h2>
+  <p class="small muted">All built from your finished-result and beading footage. Video: 9:16 for Reels/Stories, 4:5 for Feed, 15–30 s, captions burned in, no logo in the first 2 seconds.</p>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 1 · "Durham Salt Test"</b><span><span class="pill blue">Video</span><span class="pill">Pain hook</span></span></div>
+    <div class="script">
+      <div><em>0–2s</em> On screen: "This car drives the 401 every day."</div>
+      <div><em>2–8s</em> Hose/pour on coated hood, water beads and sheets off. Text: "Salt, slush, brine… it just rolls off."</div>
+      <div><em>8–18s</em> Slow gloss pass. Text: "8 years of protection. Windows + wheels coated free."</div>
+      <div><em>18–25s</em> Text: "$1,099 · Durham Region" → CTA</div>
+    </div>
+    <div class="copy">If your car lives on the 401, 412 or 407 all winter, the salt isn't just ugly. It's eating your clear coat. A ceramic coating makes salt and slush slide off, and washing takes minutes instead of an hour. Our 8-Year Coating is $1,099, and right now we're coating your windows and wheels free. Tap below to book your spot.</div>
+    <div class="meta"><b>Headline:</b> Salt-Proof Your Paint This Winter · <b>Button:</b> Get Quote</div>
+    <div class="why">Why: problem-first plus winter. No competitor we found leads with the Canadian-winter angle.</div>
+  </div>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 2 · "5-Year vs 8-Year"</b><span><span class="pill blue">Static 4:5</span><span class="pill">Price card</span></span></div>
+    <div class="script">
+      <div><em>Image</em> Split card. Left: "5-YEAR · $749". Right: "8-YEAR · $1,099 + FREE WINDOWS &amp; WHEELS · RECOMMENDED". Beading photo strip along the bottom.</div>
+    </div>
+    <div class="copy">Two options, no guessing.<br>✔ 5-Year Coating: $749<br>✔ 8-Year Coating: $1,099, with windows + wheels coated free<br>Daily driver you'll trade in a few years? Go 5. Keeping it long-term? The 8-Year costs less per year. Durham Region. Tap to book.</div>
+    <div class="meta"><b>Headline:</b> Ceramic Coating from $749 · <b>Button:</b> Get Quote</div>
+    <div class="why">Why: the longest-running ceramic ads in Canada (1,000+ days) are simple all-in price cards. Showing the price filters out bargain hunters.</div>
+  </div>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 3 · "Finished Car Reveal"</b><span><span class="pill blue">Video</span><span class="pill">City callout</span></span></div>
+    <div class="script">
+      <div><em>0–2s</em> Close-up of a mirror-like panel. Text: "Whitby, this is a [year/model] after its 8-Year coating."</div>
+      <div><em>2–15s</em> Walkaround: paint, wheels, glass.</div>
+      <div><em>15–22s</em> Beading clip. Text: "Rinse-and-go clean for 8 years."</div>
+    </div>
+    <div class="copy">Fresh out of the bay: [vehicle], prepped and 8-Year ceramic coated, windows and wheels included. If you want your car looking like this every time you wash it, tap for your spot. 8-Year: $1,099 · 5-Year: $749.</div>
+    <div class="meta"><b>Headline:</b> Ceramic Coating in Durham Region · <b>Button:</b> Get Quote</div>
+    <div class="why">Why: car showcase plus a local callout. Make one version per town (Oshawa, Whitby, Ajax, Pickering, Bowmanville) so each ad is different.</div>
+  </div>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 4 · "$137 a Year"</b><span><span class="pill blue">Static or video</span><span class="pill">Cost-per-year maths</span></span></div>
+    <div class="script">
+      <div><em>Visual</em> Big text over beading footage: "8 YEARS OF PROTECTION = $137 A YEAR". Smaller: "Windows + wheels coated free."</div>
+    </div>
+    <div class="copy">$1,099 sounds like a lot until you do the maths: 8 years of protection works out to about $137 a year. That's less than a set of floor mats, and we coat your windows and wheels free. No more waxing, no more scrubbing salt off by hand. Tap to book your 8-Year Coating.</div>
+    <div class="meta"><b>Headline:</b> 8 Years of Protection, $137/Year · <b>Button:</b> Get Quote</div>
+    <div class="why">Why: no competitor breaks the price down. It makes $1,099 feel small without needing financing.</div>
+  </div>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 5 · "Wax vs Ceramic"</b><span><span class="pill blue">Video</span><span class="pill">Contrast hook</span></span></div>
+    <div class="script">
+      <div><em>0–2s</em> Text: "Wax: a few weeks. Ceramic: up to 8 years."</div>
+      <div><em>2–15s</em> Beading and sheeting clips, gloss pass.</div>
+      <div><em>15–20s</em> Text: "5-Year $749 · 8-Year $1,099"</div>
+    </div>
+    <div class="copy">Waxing every couple of months adds up: product, time, and Saturdays you don't get back. One ceramic coating protects for 5 or 8 years. Here's what water does on a coated car. Tap for your spot.</div>
+    <div class="meta"><b>Headline:</b> Stop Waxing. Coat It Once. · <b>Button:</b> Get Quote</div>
+  </div>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 6 · "New Car? Do This First"</b><span><span class="pill blue">Video</span><span class="pill">Audience callout</span></span></div>
+    <div class="script">
+      <div><em>0–2s</em> Text: "Just picked up a new car in Durham?"</div>
+      <div><em>2–12s</em> Finished new-car footage + beading. Text: "Before you pay for the dealer's 'protection package'…"</div>
+      <div><em>12–20s</em> Text: "8-Year ceramic, $1,099, windows + wheels free."</div>
+    </div>
+    <div class="copy">New car? The paint will never be in better shape than it is right now, so that's the time to protect it. Before you sign up for the dealer's add-on, ask them what product it is and how long it lasts. Ours: 8-Year Ceramic Coating, $1,099, windows and wheels coated free. Tap for your spot.</div>
+    <div class="meta"><b>Headline:</b> Protect Your New Car Before Winter · <b>Button:</b> Get Quote</div>
+  </div>
+
+  <div class="ad">
+    <div class="ad-head"><b>Ad 7 · "Ask the Owner"</b><span><span class="pill blue">Video, selfie</span><span class="pill">Trust builder</span></span></div>
+    <div class="script">
+      <div><em>0–3s</em> You on camera: "The #1 question I get in Durham: do I really need ceramic if I wash my car every week?"</div>
+      <div><em>3–15s</em> Your honest 2–3 sentence answer, cut with beading footage.</div>
+      <div><em>15–20s</em> "Tap below and we'll get you booked: 5-Year is $749, 8-Year is $1,099 with windows and wheels free."</div>
+    </div>
+    <div class="meta"><b>Headline:</b> Honest Answer from a Detailer · <b>Button:</b> Get Quote</div>
+    <div class="why">Why: none of the 22 competitors show the owner talking. It builds trust and stands out from everything else.</div>
+  </div>
+</section>
+
+<section class="avoid">
+  <h2>6 · Hook bank (for new versions)</h2>
+  <table>
+    <tr><th style="width:55%">Hook</th><th>Type</th></tr>
+    <tr><td>"This car drives the 401 every day. Watch the water."</td><td>Visual</td></tr>
+    <tr><td>"Salt season started. Your clear coat noticed."</td><td>Pain</td></tr>
+    <tr><td>"Wax lasts weeks. This lasts 8 years."</td><td>Contrast</td></tr>
+    <tr><td>"8 years of protection for $137 a year."</td><td>Number</td></tr>
+    <tr><td>"Oshawa, this is what rinse-and-go looks like."</td><td>City + visual</td></tr>
+    <tr><td>"Do you actually need ceramic coating? Honest answer."</td><td>Question / owner</td></tr>
+    <tr><td>"5-Year or 8-Year? How to pick in 10 seconds."</td><td>Curiosity</td></tr>
+    <tr><td>"Your dealer offered paint protection. Ask them this first."</td><td>New car</td></tr>
+    <tr><td>"The wash that takes 5 minutes instead of an hour."</td><td>Benefit</td></tr>
+    <tr><td>"Windows and wheels coated free. This month only." <span class="muted">(only if true)</span></td><td>Offer / urgency</td></tr>
+  </table>
+</section>
+
+<section class="avoid">
+  <h2>7 · Launch checklist</h2>
+  <div class="two">
+    <ul class="check">
+      <li>Decide: cap the free windows + wheels offer at 10 cars in December?</li>
+      <li>Connect Pixel + Conversions API</li>
+      <li>Build the instant form (4 questions, higher intent)</li>
+      <li>Lead alerts to your phone + 5-minute text-back</li>
+    </ul>
+    <ul class="check">
+      <li>Film 3–4 vertical beading clips</li>
+      <li>Film 3–4 vertical finished-car walkarounds</li>
+      <li>Record 1 selfie video for Ad 7</li>
+      <li>Set up booking tracker: lead → ad → booked → $</li>
+    </ul>
+  </div>
+  <div class="footer-note">
+    Source: Meta Ad Library research on Canadian ceramic coating ads (Dec 2, 2026). See <code>analysis.md</code> and <code>ads.csv</code> in the same folder. "Winning" competitor ads are ranked by how long they've run and how many copies are live; Meta doesn't publish results for commercial ads.
+  </div>
+</section>
+
+</body>
+</html>
