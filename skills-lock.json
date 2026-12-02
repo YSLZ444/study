@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "competitive-ads-extractor": {
+      "commit": "cc27b98dde1b6b83de6db1db76f52804dbcbd81a",
+      "computedHash": "75ba566f404a2d867de170e3f6b9e3bc7f8431f636a81752e13b47b35a37885e",
+      "skillPath": "plugins/all-skills/skills/competitive-ads-extractor/SKILL.md",
+      "source": "davepoon/buildwithclaude",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
